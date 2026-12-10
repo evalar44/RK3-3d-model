@@ -1,0 +1,61 @@
+# Materials for tea garden
+newmtl grass
+Ka 0.1 0.1 0.1
+Kd 0.3333 0.5451 0.3608
+Ks 0.03 0.03 0.03
+Ns 5
+
+newmtl stone
+Ka 0.1 0.1 0.1
+Kd 0.6980 0.6941 0.6392
+Ks 0.03 0.03 0.03
+Ns 5
+
+newmtl tile_light
+Ka 0.1 0.1 0.1
+Kd 0.8196 0.7765 0.6824
+Ks 0.03 0.03 0.03
+Ns 5
+
+newmtl tile_dark
+Ka 0.1 0.1 0.1
+Kd 0.6863 0.6510 0.5686
+Ks 0.03 0.03 0.03
+Ns 5
+
+newmtl wood
+Ka 0.1 0.1 0.1
+Kd 0.4863 0.3216 0.2039
+Ks 0.03 0.03 0.03
+Ns 5
+
+newmtl wood_dark
+Ka 0.1 0.1 0.1
+Kd 0.3529 0.2235 0.1490
+Ks 0.03 0.03 0.03
+Ns 5
+
+newmtl wood_light
+Ka 0.1 0.1 0.1
+Kd 0.6745 0.4431 0.2824
+Ks 0.03 0.03 0.03
+Ns 5
+
+newmtl leaf
+Ka 0.1 0.1 0.1
+Kd 0.3373 0.5412 0.3294
+Ks 0.03 0.03 0.03
+Ns 5
+
+newmtl leaf_dark
+Ka 0.1 0.1 0.1
+Kd 0.2118 0.3882 0.2588
+Ks 0.03 0.03 0.03
+Ns 5
+
+newmtl lantern
+Ka 0.1 0.1 0.1
+Kd 0.9373 0.8510 0.6039
+Ks 0.03 0.03 0.03
+Ns 5
+
